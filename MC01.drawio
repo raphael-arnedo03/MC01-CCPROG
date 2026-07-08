@@ -1,0 +1,199 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="17H5ezEZ4uB6iusCHKND">
+    <mxGraphModel dx="1322" dy="1561" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LcO008EvCwAA8m8H8rQg-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="370" width="120" x="85" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LcO008EvCwAA8m8H8rQg-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Animal" vertex="1">
+          <mxGeometry height="30" width="120" x="85" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LcO008EvCwAA8m8H8rQg-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="140" width="120" x="85" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="LcO008EvCwAA8m8H8rQg-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 11px;&quot;&gt;- name : String&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;- strength: int&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;- canSwim : boolean&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;- canJump : boolean&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;- color: String&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;- terrain: String&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;- canMove : boolean&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;- isAlive : boolean&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="120" x="85" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="LcO008EvCwAA8m8H8rQg-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;+ Animal(name: String, str: int, swim: boolean, jump: boolean)&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ getName(): String&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ getStrength(): int&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ getSwim(): boolean&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ getJump(): boolean&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ getMove() : boolean&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ getAlive() : boolean&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ getColor() : String&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ setColor(color : String) : void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="10" width="120" x="85" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="P-1q1qJYEbgkh5RHhVJ3-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Board" vertex="1">
+          <mxGeometry height="30" width="100" x="255" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="P-1q1qJYEbgkh5RHhVJ3-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="100" width="100" x="255" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="VuFo80LreQH271qenFw4-22" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="P-1q1qJYEbgkh5RHhVJ3-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="440" />
+              <mxPoint x="220" y="350" />
+              <mxPoint x="280" y="350" />
+            </Array>
+            <mxPoint x="40" y="440" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P-1q1qJYEbgkh5RHhVJ3-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="220" width="100" x="255" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="P-1q1qJYEbgkh5RHhVJ3-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Player" vertex="1">
+          <mxGeometry height="30" width="100" x="85" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="VuFo80LreQH271qenFw4-7" edge="1" parent="1" source="P-1q1qJYEbgkh5RHhVJ3-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="LcO008EvCwAA8m8H8rQg-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="40" y="502" />
+              <mxPoint x="40" y="320" />
+            </Array>
+            <mxPoint x="40" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P-1q1qJYEbgkh5RHhVJ3-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="90" width="100" x="85" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="P-1q1qJYEbgkh5RHhVJ3-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="170" width="100" x="85" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="P-1q1qJYEbgkh5RHhVJ3-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- pieces : Animal[]&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- piecesCount : int&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- win : boolean&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- isTurn : boolean&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- color : String&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="10" width="100" x="85" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="P-1q1qJYEbgkh5RHhVJ3-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;+ Player(color : String)&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;+ setPieces(pieces : Animal[], b : Board) : void&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;+ getWin() : boolean&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;+ getTurn() : boolean&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;+ setWin(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;+ setTurn() : void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;+ setColor(color : String) : void&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="10" width="100" x="87.5" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="P-1q1qJYEbgkh5RHhVJ3-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="100" x="255" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="P-1q1qJYEbgkh5RHhVJ3-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="170" width="100" x="255" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="P-1q1qJYEbgkh5RHhVJ3-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="160" width="100" x="255" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="bUqRvEsoSelFwoVB2vHa-14" edge="1" parent="1" source="P-1q1qJYEbgkh5RHhVJ3-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="P-1q1qJYEbgkh5RHhVJ3-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-1q1qJYEbgkh5RHhVJ3-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Game" vertex="1">
+          <mxGeometry height="30" width="60" x="275" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="P-1q1qJYEbgkh5RHhVJ3-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 11px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;- turn : int&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;- ongoing : boolean&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;- players : Player[]&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;- animals : Animal[]&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;- animalsOne : Animal[]&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;- animalsTwo : Animal[]&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="10" width="100" x="255" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="P-1q1qJYEbgkh5RHhVJ3-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ Game(pOne : Player, pTwo : Player,&amp;nbsp; a : Animal[])&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ changeTurn() : void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ setBoard() : void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ start() : void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="10" width="100" x="253.75" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="P-1q1qJYEbgkh5RHhVJ3-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;setPieces&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="40" x="45" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="bUqRvEsoSelFwoVB2vHa-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;- tiles : Terrain[][]&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- ongoing : boolean&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- piecesAlive : int&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- animals : Animal[][]&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="10" width="95" x="260" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="bUqRvEsoSelFwoVB2vHa-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="90" x="432.5" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="bUqRvEsoSelFwoVB2vHa-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="90" x="432.5" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="bUqRvEsoSelFwoVB2vHa-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Terrain" vertex="1">
+          <mxGeometry height="30" width="60" x="447.5" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="bUqRvEsoSelFwoVB2vHa-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="100" width="90" x="432.5" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="bUqRvEsoSelFwoVB2vHa-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;- terrainType : String&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;- needSwim : boolean&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="10" width="90" x="432.5" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="bUqRvEsoSelFwoVB2vHa-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 7px;&quot;&gt;setBoard / changeTurn&lt;/span&gt;" vertex="1">
+          <mxGeometry height="10" width="40" x="312.5" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="bUqRvEsoSelFwoVB2vHa-19" edge="1" parent="1" source="LcO008EvCwAA8m8H8rQg-1" style="endArrow=diamondThin;endFill=0;endSize=24;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.004;exitY=0.958;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points">
+              <mxPoint x="86" y="384" />
+              <mxPoint x="20" y="384" />
+              <mxPoint x="20" y="535" />
+            </Array>
+            <mxPoint x="10" y="400" as="sourcePoint" />
+            <mxPoint x="85" y="535" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bUqRvEsoSelFwoVB2vHa-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;1&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="30" x="20" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="bUqRvEsoSelFwoVB2vHa-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;8&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="30" x="50" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="bUqRvEsoSelFwoVB2vHa-23" edge="1" parent="1" style="endArrow=diamondThin;endFill=1;endSize=24;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="430" y="140" as="sourcePoint" />
+            <mxPoint x="355" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bUqRvEsoSelFwoVB2vHa-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;63&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="40" x="392.5" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="bUqRvEsoSelFwoVB2vHa-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;1&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="40" x="352.5" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="VPuS5ut9QFcJpbZMME2E-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;+ setOngoing() : void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;+ updatePos(a : Animal, currX : int, currY : int, nextX : int, nextY : int) : void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;+ displayBoard() : void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;+ getAnimal(a : Animal, p : Player) : int[]&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;+ Board(t: Terrain[][])&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="10" width="95" x="257.5" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="VPuS5ut9QFcJpbZMME2E-4" edge="1" parent="1" source="P-1q1qJYEbgkh5RHhVJ3-6" style="endArrow=diamondThin;endFill=1;endSize=24;html=1;rounded=0;exitX=0.992;exitY=0.156;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="95" y="494.71" as="sourcePoint" />
+            <mxPoint x="255" y="494.71" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VPuS5ut9QFcJpbZMME2E-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;2&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="30" x="185" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="VPuS5ut9QFcJpbZMME2E-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;1&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="30" x="225" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="VuFo80LreQH271qenFw4-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;span style=&quot;font-size: 8px;&quot;&gt;+ getTerrain() : String&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 8px;&quot;&gt;+ getSwim() : boolean&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 8px;&quot;&gt;+ Terrain(s : String)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="10" width="90" x="432.5" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="VuFo80LreQH271qenFw4-5" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.013;exitY=0.714;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="255.00000000000017" y="250.00000000000009" as="sourcePoint" />
+            <mxPoint x="203.7" y="250.01999999999995" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VuFo80LreQH271qenFw4-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;updatePos&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="40" x="215" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="VuFo80LreQH271qenFw4-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="205" width="147.5" x="432.5" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="VuFo80LreQH271qenFw4-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="25" width="147.5" x="432.5" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="VuFo80LreQH271qenFw4-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="general idea" vertex="1">
+          <mxGeometry height="30" width="60" x="476.25" y="292.5" as="geometry" />
+        </mxCell>
+        <mxCell id="VuFo80LreQH271qenFw4-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font size=&quot;1&quot;&gt;A driver class creates a game object, a board object, a 2D array terrain object, 2 player objects and an animal array object . The game&#39;s constructor initializes the turn to 1, ongoing to true and creates 2 player objects while adding them to the players array.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="147.5" x="432.5" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="VuFo80LreQH271qenFw4-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="start() shuffles the pieces then asks each player on what color they want to use" vertex="1">
+          <mxGeometry height="30" width="107.5" x="358.75" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="VuFo80LreQH271qenFw4-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="setBoard(b: Board) resets the animals array and puts each animal piece back to its original position" vertex="1">
+          <mxGeometry height="95" width="107.5" x="253.75" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="VuFo80LreQH271qenFw4-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="setPieces adds 8 diff animals for that player object and adds for the piecesCount and piecesAlive for the board" vertex="1">
+          <mxGeometry height="95" width="107.5" x="80" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="VuFo80LreQH271qenFw4-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="changeTurn(b : Board) asks the player what piece they wanna move using L, R, U, D and calculates the new position from the position of the getAnimal method" vertex="1">
+          <mxGeometry height="95" width="107.5" x="253.75" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="VuFo80LreQH271qenFw4-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="updatePos checks if the next tile is occupied, if its a den or a water tile. If the animal successfully moves, the current X and Y coordinate gets assigned to null" vertex="1">
+          <mxGeometry height="30" width="145" x="242.5" y="-250" as="geometry" />
+        </mxCell>
+        <mxCell id="VuFo80LreQH271qenFw4-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="getAnimal searches for which tile the animal is at for the player who owns it and returns the x, y position" vertex="1">
+          <mxGeometry height="30" width="145" x="240" y="-160" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
